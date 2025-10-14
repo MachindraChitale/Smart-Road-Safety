@@ -1,0 +1,5 @@
+const CONFIG = {
+  OPENWEATHER_API_KEY: "YOUR_OPENWEATHER_API_KEY_HERE"
+};
+
+export default CONFIG;

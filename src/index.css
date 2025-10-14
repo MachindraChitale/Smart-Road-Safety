@@ -1,0 +1,3 @@
+body { margin: 0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+#root { height: 100vh; }
+.gauge-label { font-size: 12px; color: #ddd; }
