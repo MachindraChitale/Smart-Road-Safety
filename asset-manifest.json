@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/smart-road-safety/static/css/main.2620a88e.css",
+    "main.js": "/smart-road-safety/static/js/main.688990fb.js",
+    "index.html": "/smart-road-safety/index.html",
+    "main.2620a88e.css.map": "/smart-road-safety/static/css/main.2620a88e.css.map",
+    "main.688990fb.js.map": "/smart-road-safety/static/js/main.688990fb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2620a88e.css",
+    "static/js/main.688990fb.js"
+  ]
+}
